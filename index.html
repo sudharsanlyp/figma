@@ -5,8 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fynn Space</title>
-  <link rel="stylesheet" href="./assets/styles.css" />
+  <link rel="stylesheet" href="../assets/styles.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 
 </head>
 
@@ -17,16 +18,19 @@
     <div class="nav-container">
 
       <div class="logo">
-        <img src="./images/logo.jpg" alt="Fynn Space Logo">
+        <a href="index.html">
+          <img src="./images/logo.jpg" alt="Fynn Space Logo">
+        </a>
       </div>
+
 
       <nav>
         <ul class="nav-links">
-          <li><a class="active" href="#">Home</a></li>
-          <li><a href="#">About Us</a></li>
+          <li><a  href="#">Home</a></li>
+          <li><a href="#about">About Us</a></li>
 
           <li class="dropdown">
-            <a href="#">Services ▾</a>
+            <a href="#services">Services ▾</a>
             <ul class="dropdown-menu">
               <li><a href="#">Modular Kitchen</a></li>
               <li><a href="#">Wardrobe</a></li>
@@ -36,29 +40,27 @@
           </li>
 
           <li class="dropdown">
-            <a href="#">Projects ▾</a>
+            <a href="#projects">Projects ▾</a>
             <ul class="dropdown-menu">
               <li><a href="#">Home Interiors</a></li>
               <li><a href="#">Commercial Designs</a></li>
             </ul>
           </li>
 
-          <li><a href="#">Contact Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
         </ul>
       </nav>
 
       <div class="contact-box">
-  <span class="phone"><i class="fa-solid fa-phone"></i></span>
-  <span class="number">+91 9514991999</span>
-  <span class="mail">✉</span>
-</div>
-
-
-      <!-- Hamburger Button -->
-      <div class="menu-toggle">
-        <i class="fa fa-bars"></i>
+        <img src="./images/top-mob.png" class="phone-icon" alt="Phone Icon">
+        <span class="number"><a href="tel:+919514991999">+91 9514991999</a></span>
+        <span class="mail">✉</span>
+        <span class="divider"></span>
       </div>
-
+      <!-- HAMBURGER -->
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
     </div>
   </header>
 
@@ -67,20 +69,46 @@
   <section class="hero">
     <div class="overlay"></div>
     <img src="./images/banner1.jpg" alt="Interior Banner">
+    <a href="#" class="free-Estimate-btn">
+      <img src="../images/about-icon.png" alt="" class="Estimate">
+      Free Estimate
+    </a>
+
 
     <div class="hero-text">
       <h1>TRANSFORMING <span class="small-line">SPACES, ENRICHING</span> LIVES</h1>
       <p>Your space deserves the best and we make sure<br> you get it.</p>
 
-      <a href="#" class="hero-btn"><i class="fas fa-images"></i>
+      <a href="#" class="view-gallery-btn">
+        <img src="../images/about-icon.png" alt="" class="gallery-icon">
         View Gallery
-
       </a>
+      <!-- Floating Action Buttons -->
+      <!-- Floating Action Buttons - Fixed to Right Corner -->
+      <div class="floating-buttons">
+        <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-btn">
+          <img src="../images/wj.png" alt="WhatsApp">
+        </a>
+        <a href="#" class="free-estimate-btn">
+          <img src="../images/about-icon.png" alt="" class="estimate-icon">
+          Free Estimate
+        </a>
+      </div>
+
+      <div class="arrow-buttons">
+        <button class="arrow left">
+          <img src="./images/banner-left.jpg" alt="Left">
+        </button>
+        <button class="arrow right">
+          <img src="./images/banner-right.jpg" alt="Right">
+        </button>
+      </div>
 
     </div>
   </section>
 
-  <div class="container">
+
+  <div class="container" id="about">
 
     <!-- LEFT COLUMN -->
     <div class="left-panel">
@@ -128,23 +156,27 @@
 
     <!-- RIGHT COLUMN -->
     <div class="right-panel">
-      <div class="welcome">
+      <div class="about-info">
         <h4>Welcome to</h4>
         <h3>FYNN SPACE – Interiors & Exteriors</h3>
         <p>At <b>FYNN SPACE</b>, we design and deliver interior & exterior solutions that blend functionality, elegance,
-          and durability.
-          Based in Namakkal, we’ve been creating dream spaces for over 3 years,
+          and durability. Based in Namakkal, we’ve been creating dream spaces for over 3 years,
           completing both residential and commercial projects with unmatched quality and customer satisfaction.
         </p>
-        <a href="#about" class="btn">About More</a>
+        <a href="#" class="view-gallery-btn">
+          <img src="../images/about-icon.png" alt="" class="gallery-icon">
+          About More
+        </a>
+
       </div>
     </div>
+
 
   </div>
 
 
-  <section class="projects">
-    <h2>Our Project: <span>DESIGN IDEAS FOR EVERY SPACE</span></h2>
+  <section class="projects" id="projects">
+    <h2>Our Project <span>DESIGN IDEAS FOR EVERY SPACE</span></h2>
 
     <div class="grid">
       <div class="card">
@@ -181,89 +213,115 @@
       </div>
     </div>
 
-    <a href="#" class="view-more">View More Projects</a>
+    <a href="#" class="view-more">
+      <img src="../images/about-icon.png" alt="" class="view-more-icon">
+      View More Projects
+    </a>
   </section>
 
 
-<section class="why-choose hero" aria-label="Why choose us section">
-  <div class="panel" aria-label="Why Choose Us panel">
-    <h2>WHY CHOOSE US</h2>
-    <p>With us, you experience the power of ideas, design and craftsmanship come alive.</p>
+  <section class="why-choose hero" aria-label="Why choose us section">
+    <div class="panel" aria-label="Why Choose Us panel">
+      <h2>WHY CHOOSE US</h2>
+      <p>With us, you experience the power of ideas, design and craftsmanship come alive.</p>
 
-    <div class="features" aria-label="Key features">
-      <div class="feature">
-        <img src="./images/why/1.png" alt="Balcony" />
-        <div class="feature-title">3+ YEARS OF EXPERTISE IN INTERIORS & EXTERIORS.</div>
-      </div>
+      <div class="features" aria-label="Key features">
+        <div class="feature">
+          <img src="./images/why/1.png" alt="Balcony" />
+          <div class="feature-title">3+ YEARS OF EXPERTISE IN <br>INTERIORS & EXTERIORS.</div>
+        </div>
 
-      <div class="feature">
-        <img src="./images/why/2.png" alt="Balcony" />
-        <div class="feature-title">CUSTOMER-CENTRIC APPROACH WITH PERSONALIZED SERVICE.</div>
-      </div>
+        <div class="feature">
+          <img src="./images/why/4.png" alt="Balcony" />
+          <div class="feature-title">CUSTOMER-CENTRIC APPROACH <br>WITH PERSONALIZED SERVICE.</div>
+        </div>
 
-      <div class="feature">
-        <img src="./images/why/3.png" alt="Balcony" />
-        <div class="feature-title">QUALITY MATERIALS FOR LONG- LASTING RESULTS.</div>
-      </div>
+        <div class="feature">
+          <img src="./images/why/2.png" alt="Balcony" />
+          <div class="feature-title">QUALITY MATERIALS FOR LONG- LASTING RESULTS.</div>
+        </div>
 
-      <div class="feature">
-        <img src="./images/why/4.png" alt="Balcony" />
-        <div class="feature-title">COMPLETE SOLUTIONS – DESIGN, SUPPLY, AND INSTALLATION.</div>
-      </div>
+        <div class="feature">
+          <img src="./images/why/5.png" alt="Balcony" />
+          <div class="feature-title">COMPLETE SOLUTIONS – DESIGN, SUPPLY, AND INSTALLATION.</div>
+        </div>
 
-      <div class="feature">
-        <img src="./images/why/5.png" alt="Balcony" />
-        <div class="feature-title">PROVEN TRACK RECORD WITH SUCCESSFUL HOME AND COMMERCIAL PROJECTS.</div>
+        <div class="feature">
+          <img src="./images/why/3.png" alt="Balcony" />
+          <div class="feature-title">PROVEN TRACK RECORD WITH SUCCESSFUL HOME AND COMMERCIAL PROJECTS.</div>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- Right side background image -->
+  <div class="hero-img" aria-label="Showcase image" role="img"></div>
+  </section>
 
 
 
-      <!-- Right side background image -->
-      <div class="hero-img" aria-label="Showcase image" role="img"></div>
-    </section>
-
-
-
-
-
-  <section class="services-section">
+  <section class="services-section" id="services">
     <h1 class="section-title">SERVICES</h1>
-    <p class="section-subtitle">We provide end-to-end interior and exterior solutions, including</p>
+    <p class="section-subtitle">
+      We provide end-to-end interior and exterior solutions, including
+    </p>
 
-    <div class="services-grid">
-      <div class="service-card">
-        <img src="./images/service/1.jpg" alt="Modular Kitchen" />
-        <h2>Modular Kitchens</h2>
-        <p>Stylish, space-efficient, and tailored to your lifestyle.</p>
-      </div>
-      <div class="service-card">
-        <img src="./images/service/2.jpg" alt="Cupboards & Storage" />
-        <h2>Cupboards & Storage</h2>
-        <p>Durable wooden and aluminium cupboards crafted for smart storage.</p>
-      </div>
-      <div class="service-card">
-        <img src="./images/service/3.jpg" alt="Roofing Solutions" />
-        <h2>Roofing Solutions</h2>
-        <p>Strong, long-lasting, and aesthetically appealing.</p>
-      </div>
-      <div class="service-card">
-        <img src="./images/service/4.jpg" alt="Ceiling Works" />
-        <h2>Ceiling Works</h2>
-        <p>False ceilings & soffit ceilings for modern finishes.</p>
+    <div class="slider-wrapper">
+      <div class="services-grid">
+        <div class="service-card">
+          <img src="./images/service/1.jpg" alt="Modular Kitchen" />
+          <h2>Modular Kitchens</h2>
+          <p>Stylish, space-efficient, and tailored to your lifestyle.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="./images/service/2.jpg" alt="Cupboards & Storage" />
+          <h2>Cupboards & Storage</h2>
+          <p>Durable wooden and aluminium cupboards crafted for smart storage.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="./images/service/3.jpg" alt="Roofing Solutions" />
+          <h2>Roofing Solutions</h2>
+          <p>Strong, long-lasting, and aesthetically appealing.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="./images/service/4.jpg" alt="Ceiling Works" />
+          <h2>Ceiling Works</h2>
+          <p>False ceilings & soffit ceilings for modern finishes.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="./images/service/5.jpg" alt="Wall Painting" />
+          <h2>Wall Painting</h2>
+          <p>Premium wall textures & finishes to suit your interiors.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="./images/service/6.jpg" alt="Flooring Solutions" />
+          <h2>Flooring Solutions</h2>
+          <p>Wooden, marble, and vinyl flooring with expert finishing.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="./images/service/7.jpg" alt="Exterior Works" />
+          <h2>Exterior Works</h2>
+          <p>Beautiful façades and outdoor designs to elevate your space.</p>
+        </div>
       </div>
     </div>
 
     <div class="nav-arrows">
-      <span>&lt;</span>
-      <span>&gt;</span>
+      <span class="arrow prev">&lt;</span>
+      <span class="arrow next">&gt;</span>
     </div>
   </section>
 
 
-   <section class="testimonial-layout">
+
+
+  <section class="testimonial-layout">
     <div class="left-side">
       <img src="./images/testbg1.jpg" alt="Modern Dining Interior" />
     </div>
@@ -271,9 +329,9 @@
       <img src="./images/testbg2.jpg" alt="Architectural Sketch Background" />
       <div class="testimonial-content">
         <h2><span class="highlight">Testimonials</span></h2>
-
-       <h4>Customer Reviews</h4>
-  <h5><span class="highlight">Residential Interior Design</span></h5>
+        <h3>99</h3>
+        <h4>Customer Reviews</h4>
+        <h5><span class="highlight">Residential Interior Design</span></h5>
 
         <p>
           We recently renovated our home in Namakkal and chose Fynn Space for the interior design.
@@ -282,10 +340,15 @@
           was seamless. They transformed our house into a warm, elegant, and functional space we’re proud of.
           Highly recommended!
         </p>
-         <p class="author">Mrs. Kavitha R.,<br><span class="highlight">Namakkal</span></p>
-
+        <p class="author">Mrs. Kavitha R.,<br><span class="highlight">Namakkal</span></p>
+        <div class="scroll-btn">
+          <span class="dot"></span>
+          <span class="dot active"></span>
+          <span class="dot"></span>
+        </div>
       </div>
     </div>
+
   </section>
 
 
@@ -329,19 +392,24 @@
 
       <div class="process-item">
         <div class="step-number">6</div>
-        <h3>Final Handover & Maintenance</h3>
+        <h3>Final Handover<br> & Maintenance</h3>
         <p>We ensure quality finishing and provide guidance for long-term care.</p>
       </div>
     </div>
   </section>
 
 
-  <footer class="fynn-footer">
+  <footer class="fynn-footer" id="contact">
     <div class="footer-container">
       <!-- Contact Section -->
       <div class="footer-section contact">
         <h3>Contact Us</h3>
-        <p><i class="fa-solid fa-phone"></i> +91 9514991999, +91 9514992999</p>
+        <p>
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:+919514991999">+91 9514991999</a>,
+          <a href="tel:+919514992999">+91 9514992999</a>
+        </p>
+
         <p><i class="fa-solid fa-envelope"></i> <a href="mailto:fynnspace@hotmail.com">fynnspace@hotmail.com</a></p>
         <p><i class="fa-solid fa-location-dot"></i> Salem Road, Namakkal, Tamil Nadu - 637001</p>
 
@@ -361,36 +429,52 @@
 
         <p>Welcome to Fynn Space, where we redefine spaces with our exceptional range of interior and exterior products.
         </p>
-        <a href="#" class="details-btn"><i class="./"></i> View More Details</a>
+        <a href="#" class="view-details-btn">
+          <img src="../images/about-icon.png" alt="" class="details-icon">
+          View More Details
+        </a>
+
       </div>
 
       <!-- Gallery Section -->
       <div class="footer-section gallery">
-        <h3>Gallery</h3>
+        <h3 class="gallery">Ga<span class="underline">llery</span></h3>
+
         <div class="gallery-grid">
-          <img src="./images/footer-img1.jpg" alt="Living Room">
-          <img src="./images/footer-img2.jpg" alt="Wall Decor">
-          <img src="./images/footer-img3.jpg" alt="Outdoor Structure">
-          <img src="./images/footer-img4.jpg" alt="Interior Setup">
-          <img src="./images/footer-img5.jpg" alt="Exterior Design">
-          <img src="./images/footer-img6.jpg" alt="Decorative Space">
+          <div class="img-box"><img src="./images/footer-img1.jpg" alt="Living Room"></div>
+          <div class="img-box"><img src="./images/footer-img2.jpg" alt="Wall Decor"></div>
+          <div class="img-box"><img src="./images/footer-img3.jpg" alt="Outdoor Structure"></div>
+          <div class="img-box"><img src="./images/footer-img4.jpg" alt="Interior Setup"></div>
+          <div class="img-box"><img src="./images/footer-img5.jpg" alt="Exterior Design"></div>
+          <div class="img-box"><img src="./images/footer-img6.jpg" alt="Decorative Space"></div>
         </div>
+
+      </div>
+  </footer>
+
+  <!-- Bottom Footer -->
+  <footer>
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+
+        <p class="footer-copy">
+          Copyright © 2025 Fynn Space. All Rights Reserved. | Developed By
+          <a href="https://prozsolutions.in" class="footer-link" target="_blank">
+            ProZ Solutions LLP
+          </a>.
+        </p>
+
+        <nav class="footer-nav">
+          <a href="#">Home/</a>
+          <a href="#about">About Us/</a>
+          <a href="#services">Services/</a>
+          <a href="#projects">Projects/</a>
+          <a href="#contact">Contact Us</a>
+        </nav>
+
       </div>
     </div>
 
-    <!-- Bottom Footer -->
-    <div class="footer-bottom">
-      <div class="footer-bottom-content">
-        <p class="footer-copy">© 2025 Fynn Space. All Rights Reserved. | Developed By ProZ Solutions LLP.</p>
-        <nav class="footer-nav">
-          <a href="#">Home</a>
-          <a href="#">About Us/</a>
-          <a href="#">Services/</a>
-          <a href="#">Projects/</a>
-          <a href="#">Contact Us </a>
-        </nav>
-      </div>
-    </div>
   </footer>
 
   <!-- Font Awesome for Icons -->
@@ -398,15 +482,236 @@
 
 
 
+  <script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+const dropdowns = document.querySelectorAll('.dropdown');
+const icon = menuToggle.querySelector('i');
+
+// Toggle mobile menu
+menuToggle.addEventListener('click', () => {
+  nav.classList.toggle('active');
+
+  // Hamburger <-> X toggle
+  if (nav.classList.contains('active')) {
+    icon.classList.remove('fa-bars');
+    icon.classList.add('fa-times');
+  } else {
+    icon.classList.remove('fa-times');
+    icon.classList.add('fa-bars');
+  }
+});
+
+// Dropdowns in mobile
+dropdowns.forEach(dropdown => {
+  const link = dropdown.querySelector('a');
+
+  link.addEventListener('click', e => {
+    if (window.innerWidth <= 992) {
+      e.preventDefault(); // prevent page jump
+      dropdown.classList.toggle('open'); // toggle submenu
+    }
+  });
+});
+
+// Close menu when clicking outside, but only if menu is open
+document.addEventListener('click', e => {
+  if (!nav.contains(e.target) && !menuToggle.contains(e.target)) {
+    nav.classList.remove('active');
+    icon.classList.remove('fa-times');
+    icon.classList.add('fa-bars');
+    // Close all dropdowns
+    dropdowns.forEach(d => d.classList.remove('open'));
+  }
+});
+</script>
+
+
+
 
   <script>
-    const menuToggle = document.querySelector(".menu-toggle");
-    const nav = document.querySelector("nav");
+    const grid = document.querySelector('.services-grid');
+    const cards = document.querySelectorAll('.service-card');
+    const nextBtn = document.querySelector('.next');
+    const prevBtn = document.querySelector('.prev');
 
-    menuToggle.addEventListener("click", () => {
-      nav.classList.toggle("active");
+    let index = 0;
+    const cardWidth = cards[0].offsetWidth + 20; // include gap
+    const totalCards = cards.length;
+
+    // Clone first few cards for infinite looping
+    for (let i = 0; i < 3; i++) {
+      const clone = cards[i].cloneNode(true);
+      grid.appendChild(clone);
+    }
+
+    function slide() {
+      grid.style.transition = "transform 0.6s ease-in-out";
+      grid.style.transform = `translateX(-${index * cardWidth}px)`;
+    }
+
+    function resetPosition() {
+      grid.style.transition = "none";
+      grid.style.transform = `translateX(0px)`;
+      index = 0;
+    }
+
+    // Next button
+    nextBtn.addEventListener('click', () => {
+      index++;
+      slide();
+      if (index >= totalCards) {
+        setTimeout(resetPosition, 600);
+      }
     });
+
+    // Previous button
+    prevBtn.addEventListener('click', () => {
+      if (index <= 0) {
+        index = totalCards - 1;
+        grid.style.transition = "none";
+        grid.style.transform = `translateX(-${index * cardWidth}px)`;
+      }
+      setTimeout(() => {
+        index--;
+        slide();
+      }, 20);
+    });
+
+    // Auto-slide every 3s
+    setInterval(() => {
+      index++;
+      slide();
+      if (index >= totalCards) {
+        setTimeout(resetPosition, 600);
+      }
+    }, 3000);
   </script>
+
+
+  // ...existing code...
+  <script>
+    // Testimonial slider with background image scrolling + content change
+    const dots = document.querySelectorAll('.scroll-btn .dot');
+    const rightSide = document.querySelector('.testimonial-layout .right-side');
+    const testimonialContent = document.querySelector('.testimonial-content');
+    let currentSlide = 0;
+
+    // Testimonials with images and content
+    const testimonials = [
+      {
+        bgImage: './images/testbg2.jpg',
+        text: "We recently renovated our home in Namakkal and chose Fynn Space for the interior design. From the first consultation to the final handover, their team was professional, creative, and incredibly detail-oriented. The design matched our vision perfectly, and the implementation was seamless. They transformed our house into a warm, elegant, and functional space we're proud of. Highly recommended!",
+        author: "Mrs. Kavitha R.",
+        location: "Namakkal",
+        rating: "99"
+      },
+      {
+        bgImage: './images/testbg2.jpg',
+        text: "Exceptional service and outstanding quality! Fynn Space transformed our office space into a modern, productive environment. Their attention to detail, timely delivery, and professional approach made the entire process smooth and stress-free. The final result exceeded our expectations. Truly grateful!",
+        author: "Mr. Rajesh Kumar",
+        location: "Salem",
+        rating: "99"
+      },
+      {
+        bgImage: './images/testbg2.jpg',
+        text: "Best interior design experience ever! The team at Fynn Space understood our vision perfectly and delivered beyond expectations. From concept to execution, every detail was carefully handled. Our home now feels like a luxury resort. We highly recommend Fynn Space to anyone seeking quality interiors.",
+        author: "Ms. Priya Sharma",
+        location: "Erode",
+        rating: "99"
+      }
+    ];
+
+    function showSlide(index) {
+      // Validate index
+      if (index < 0) currentSlide = testimonials.length - 1;
+      if (index >= testimonials.length) currentSlide = 0;
+
+      const testimonial = testimonials[currentSlide];
+
+      // Smooth fade-out transition
+      rightSide.style.opacity = '0.7';
+
+      setTimeout(() => {
+        // Change background image
+        const bgImage = rightSide.querySelector('img');
+        if (bgImage) {
+          bgImage.style.transition = 'transform 0.6s ease-in-out';
+          bgImage.src = testimonial.bgImage;
+        }
+
+        // Update testimonial text
+        const paraElements = testimonialContent.querySelectorAll('p');
+        if (paraElements.length > 0) {
+          paraElements[0].textContent = testimonial.text;
+        }
+
+        // Update author info
+        const authorElement = testimonialContent.querySelector('.author');
+        if (authorElement) {
+          authorElement.innerHTML = `${testimonial.author},<br><span class="highlight">${testimonial.location}</span>`;
+        }
+
+        // Update rating number
+        const h3Element = testimonialContent.querySelector('h3');
+        if (h3Element) {
+          h3Element.textContent = testimonial.rating;
+        }
+
+        // Fade back in
+        rightSide.style.opacity = '1';
+      }, 300);
+
+      // Update active dot
+      dots.forEach((dot, i) => {
+        if (i === currentSlide) {
+          dot.classList.add('active');
+        } else {
+          dot.classList.remove('active');
+        }
+      });
+    }
+
+    // Click handler for dots
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        currentSlide = index;
+        showSlide(currentSlide);
+      });
+    });
+
+    // Auto-slide every 5 seconds
+    let autoSlideInterval;
+
+    function startAutoSlide() {
+      autoSlideInterval = setInterval(() => {
+        currentSlide = (currentSlide + 1) % testimonials.length;
+        showSlide(currentSlide);
+      }, 5000);
+    }
+
+    function stopAutoSlide() {
+      clearInterval(autoSlideInterval);
+    }
+
+    // Stop auto-slide on manual click, then restart
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        stopAutoSlide();
+        startAutoSlide();
+      });
+    });
+
+    // Add smooth transition CSS
+    rightSide.style.transition = 'opacity 0.3s ease-in-out';
+
+    // Start auto-slide on load
+    startAutoSlide();
+  </script>
+  // ...existing code...
+
+
+
 
 </body>
 
